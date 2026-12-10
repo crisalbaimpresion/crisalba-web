@@ -1,5 +1,4 @@
-const MEDIA="https://media.base44.com/images/public/6b19814dcd842379b331b947/";
-const img=(file)=>MEDIA+file;
+const img=(file)=>"/assets/images/"+file;
 const business={name:"Crisalba Impresión",town:"Elche de la Sierra",province:"Albacete",region:"Sierra del Segura",phone:"625 647 241",whatsapp:"+34 625 647 241"};
 const nav=[["Inicio","/"],["Servicios","/servicios"],["Trabajos","/trabajos"],["Sobre nosotros","/nosotros"],["Contacto","/contacto"]];
 const services=[
